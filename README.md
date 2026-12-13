@@ -7,21 +7,6 @@
 
 ---
 
-## Table of Contents
-
-1. [Project Overview](#1-project-overview)
-2. [Technologies Used](#2-technologies-used)
-3. [Database Structure](#3-database-structure)
-4. [Data Model & Relationships](#4-data-model--relationships)
-5. [Data Cleaning & Power Query](#5-data-cleaning--power-query)
-6. [Dashboard Pages](#6-dashboard-pages)
-7. [DAX Measures](#7-dax-measures)
-8. [Key Business Questions](#8-key-business-questions)
-9. [Project Screenshots](#9-project-screenshots)
-10. [Repository Structure](#10-Project-Demosiation)
-
----
-
 ## 1. Project Overview
 
 This project is an interactive Power BI dashboard that analyses the performance of a retail banking business. It brings deposits, loans, EMI collections, branch performance, transactions and geography together in one report.
