@@ -1,4 +1,4 @@
-<div align="center">
+
 
 # HDFC Bank - Banking & Portfolio Overview Dashboard
 
@@ -307,18 +307,21 @@ The dashboard is designed to answer:
 ## 9. Project Screenshots
 
 ### Home Page / Project Overview
-<img src="assets/dashboard-home.png" alt="Dashboard home page" width="100%">
+<img width="2720" height="1530" alt="1 Home Page " src="https://github.com/user-attachments/assets/cb49504d-b7b8-42ea-8ff9-0e0a4793269d" />
+
 
 ### Deposits vs Targets Dashboard
-<img src="assets/deposits-dashboard.png" alt="Deposits vs Targets dashboard" width="100%">
+<img width="2720" height="1530" alt="Page 1" src="https://github.com/user-attachments/assets/08653667-a63b-42df-afc0-91c111589871" />
+
 
 ### Loan Portfolio Dashboard
-<img src="assets/loan-portfolio.png" alt="Loan Portfolio dashboard" width="100%">
+<img width="2720" height="1530" alt="Page 2" src="https://github.com/user-attachments/assets/6b65e678-9dc5-459a-9849-870726afedff" />
+
 
 ### Branch Performance Dashboard
-<img src="assets/branch-performance.png" alt="Branch Performance dashboard" width="100%">
+<img width="2720" height="1530" alt="Page 3" src="https://github.com/user-attachments/assets/acaa4793-bb09-418c-9075-683092b21d8b" />
 
----
+
 
 ## 10. Project Demonstration
 
